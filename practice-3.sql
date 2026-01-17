@@ -13,3 +13,5 @@
 -- | Beverly                |
 
 
+Select distinct neighborhood from listings
+Order by neighborhood asc

@@ -5,3 +5,6 @@
 -- +----------+
 
 
+Select count(*)
+From listings
+Where neighborhood = "Lincoln Park"

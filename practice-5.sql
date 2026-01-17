@@ -13,3 +13,6 @@
 -- +-------------------------------------+----------+
 
 
+Select property_type, count(*) from listings
+where neighborhood = "Hyde Park"
+Group by property_type

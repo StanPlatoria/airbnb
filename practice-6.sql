@@ -16,3 +16,7 @@
 -- | Burnside               | 10       |
 
 
+select a.neighborhood, count(*)
+from listings a
+join reviews b on a.id = b.listing_id
+group by a.neighborhood
